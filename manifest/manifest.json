@@ -1,0 +1,35 @@
+{
+  "$schema": "https://developer.microsoft.com/en-us/json-schemas/teams/v1.17/MicrosoftTeams.schema.json",
+  "manifestVersion": "1.17",
+  "version": "1.0.0",
+  "id": "a2d091f5-20da-4506-8582-b47ab6ec7235",
+  "developer": {
+    "name": "NOIS",
+    "websiteUrl": "https://example.com",
+    "privacyUrl": "https://example.com/privacy",
+    "termsOfUseUrl": "https://example.com/terms"
+  },
+  "name": {
+    "short": "PolicyBot",
+    "full": "NOIS Internal Policy Chatbot"
+  },
+  "description": {
+    "short": "Tra cứu chính sách nội bộ",
+    "full": "Bot hỗ trợ tra cứu chính sách, quy trình HR và guideline công ty."
+  },
+  "icons": {
+    "color": "color.png",
+    "outline": "outline.png"
+  },
+  "accentColor": "#0078D4",
+  "bots": [
+    {
+      "botId": "a2d091f5-20da-4506-8582-b47ab6ec7235",
+      "scopes": ["personal", "team", "groupchat"],
+      "supportsFiles": false,
+      "isNotificationOnly": false
+    }
+  ],
+  "permissions": ["identity", "messageTeamMembers"],
+  "validDomains": ["policy-bot-nois.azurewebsites.net"]
+}
